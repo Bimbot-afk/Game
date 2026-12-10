@@ -78,3 +78,5 @@ gameee/
 │   └── heath_colect.gd         # Curación
 ├── export_presets.cfg
 └── project.godot
+
+goty
